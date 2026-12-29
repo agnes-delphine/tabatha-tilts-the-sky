@@ -41,6 +41,10 @@ height = 2.25
 radius = 0.43896484
 height = 4.5356445
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r8bql"]
+transparency = 1
+albedo_color = Color(1, 1, 1, 0.6431373)
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
 size = Vector3(2.9072266, 1, 1.8531494)
 
@@ -106,10 +110,12 @@ shape = SubResource("CapsuleShape3D_we0b7")
 
 [node name="CameraFocus" type="Node3D" parent="." unique_id=1810792066]
 unique_name_in_owner = true
-visible = false
 
 [node name="CSGCylinder3D" type="CSGCylinder3D" parent="CameraFocus" unique_id=656603156]
+visible = false
 height = 0.378
+sides = 16
+material = SubResource("StandardMaterial3D_r8bql")
 
 [node name="Model" parent="." unique_id=1949507382 instance=ExtResource("2_yqrof")]
 unique_name_in_owner = true
@@ -245,7 +251,7 @@ unique_name_in_owner = true
 [node name="Camera3D" type="Camera3D" parent="CameraGroup/CameraPivot" unique_id=1398001316]
 unique_name_in_owner = true
 physics_interpolation_mode = 1
-transform = Transform3D(1, 0, 0, 0, 1.7881393e-07, 0.99999994, 0, -0.99999994, 1.7881393e-07, 0, 8, 5.364418e-07)
+transform = Transform3D(1, 0, 0, 0, 3.5762787e-07, 0.99999994, 0, -0.99999994, 3.5762787e-07, 0, 8, 5.364418e-07)
 top_level = true
 fov = 100.0
 

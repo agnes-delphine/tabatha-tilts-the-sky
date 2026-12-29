@@ -2,25 +2,26 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://brh60ooeddl2x"
-path.s3tc="res://.godot/imported/tabitha_Odachi Base Color.png-59d21fa7fd658a9c725b71ab52d37ebc.s3tc.ctex"
+uid="uid://byvx8dnqw4bps"
+path.s3tc="res://.godot/imported/tabitha_Hair.png-ba0994c51947350b516735b634a09651.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "86074952c81f08531b1c2c2143acbf5e"
+"md5": "1de608286f85abeaab0fd6f1d8893925"
 }
 
 [deps]
 
-source_file="res://entities/player/assets/tabitha_Odachi Base Color.png"
-dest_files=["res://.godot/imported/tabitha_Odachi Base Color.png-59d21fa7fd658a9c725b71ab52d37ebc.s3tc.ctex"]
+source_file="res://entities/player/tabitha_Hair.png"
+dest_files=["res://.godot/imported/tabitha_Hair.png-ba0994c51947350b516735b634a09651.s3tc.ctex"]
 
 [params]
 
 compress/mode=2
 compress/high_quality=false
+compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
@@ -29,6 +30,8 @@ compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=true
 mipmaps/limit=-1
+mipmaps/preserve_alpha_test_coverage=false
+mipmaps/alpha_test_threshold=0.5
 roughness/mode=0
 roughness/src_normal=""
 process/channel_remap/red=0

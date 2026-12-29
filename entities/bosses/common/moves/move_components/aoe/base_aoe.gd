@@ -9,8 +9,10 @@ class_name BossActionAOEDamageComponent
 @export var lifetime := 1.0
 ## The damage this AOE does.
 @export var damage : DamageInstance
+## The size of the AOE.
+@export var size := Vector2(1.0, 1.0)
 
-func get_aoe() -> BaseAOEDamageEntity:
+func spawn_aoe() -> BaseAOEDamageEntity:
 	var aoe : BaseAOEDamageEntity = aoe_entity.instantiate()
 	if !is_instance_valid(damage):
 		damage = DamageInstance.new()
@@ -18,6 +20,8 @@ func get_aoe() -> BaseAOEDamageEntity:
 	aoe.delay = delay
 	aoe.lifetime = lifetime
 	aoe.damage = damage
+	
+	aoe.scale = Vector3(size.x, aoe.scale.y, size.y)
 	
 	add_child(aoe)
 	aoe.execute()

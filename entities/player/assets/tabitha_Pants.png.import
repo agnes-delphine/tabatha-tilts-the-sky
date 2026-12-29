@@ -2,25 +2,26 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dc6psgur1qonm"
-path.s3tc="res://.godot/imported/tabitha_Sheath Base Color.png-e3303fc846060d06c2a4c9f41d542708.s3tc.ctex"
+uid="uid://ctbhcsmdsnfir"
+path.s3tc="res://.godot/imported/tabitha_Pants.png-2cc820ab2a93e8dfaf478cd89ec1b1d5.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "61a5ce0a17aaafda8c45442cc41b48e2"
+"md5": "38a686a474467f51c02f81cf77dcefba"
 }
 
 [deps]
 
-source_file="res://entities/player/assets/tabitha_Sheath Base Color.png"
-dest_files=["res://.godot/imported/tabitha_Sheath Base Color.png-e3303fc846060d06c2a4c9f41d542708.s3tc.ctex"]
+source_file="res://entities/player/assets/tabitha_Pants.png"
+dest_files=["res://.godot/imported/tabitha_Pants.png-2cc820ab2a93e8dfaf478cd89ec1b1d5.s3tc.ctex"]
 
 [params]
 
 compress/mode=2
 compress/high_quality=false
+compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
@@ -29,6 +30,8 @@ compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=true
 mipmaps/limit=-1
+mipmaps/preserve_alpha_test_coverage=false
+mipmaps/alpha_test_threshold=0.5
 roughness/mode=0
 roughness/src_normal=""
 process/channel_remap/red=0

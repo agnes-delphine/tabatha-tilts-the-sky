@@ -26,8 +26,10 @@
 [ext_resource type="Resource" uid="uid://dbeihugmo2hcr" path="res://entities/bosses/common/dialogue/phase_testing_dialogue.dialogue" id="18_31sk6"]
 [ext_resource type="Script" uid="uid://4p6rarju15hm" path="res://entities/bosses/common/moves/move_to_random.gd" id="19_cy5xk"]
 [ext_resource type="Resource" uid="uid://bxhyrs8j1tg6g" path="res://entities/bosses/common/dialogue/phase_testing_dialogue_2.dialogue" id="19_e8evs"]
+[ext_resource type="Script" uid="uid://b4dfe3k3x5tll" path="res://addons/dialogue_manager/dialogue_voice.gd" id="20_ejlxi"]
 [ext_resource type="Script" uid="uid://dfgqq3s7hs5cn" path="res://entities/bosses/common/abstract/moves/base_boss_move.gd" id="20_n0nbi"]
 [ext_resource type="PackedScene" uid="uid://dhvxxnykj6dyn" path="res://entities/bosses/common/moves/move_components/projectile/projectile_burst/projectile_burst.tscn" id="21_026qv"]
+[ext_resource type="AudioStream" uid="uid://cpyyqqui540qx" path="res://entities/common/assets/audio/voice.wav" id="21_t4y0t"]
 [ext_resource type="PackedScene" uid="uid://63blrdikirxp" path="res://entities/bosses/common/moves/move_components/projectile/projectile_radial/projectile_radial.tscn" id="22_n4kqj"]
 [ext_resource type="Script" uid="uid://bdoaw6km1fktk" path="res://entities/bosses/common/moves/move_components/aoe/base_aoe.gd" id="30_6bmxe"]
 [ext_resource type="Script" uid="uid://dj1r31g1o0rum" path="res://entities/bosses/common/moves/move_components/aoe/spawn_at_feet/boss_action_spawn_aoe_at_player_feet_component.gd" id="30_pbdpo"]
@@ -44,6 +46,11 @@ metadata/_custom_type_script = "uid://cdfq2i21dytg3"
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_kords"]
 radius = 1.892854
+
+[sub_resource type="Resource" id="Resource_yj6s3"]
+script = ExtResource("20_ejlxi")
+typing_sfx = ExtResource("21_t4y0t")
+metadata/_custom_type_script = "uid://b4dfe3k3x5tll"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o5h7e"]
 albedo_color = Color(1, 0, 0, 1)
@@ -120,6 +127,7 @@ phase_to_dialogue = {
 NodePath("../../../BossMovesetControllerComponent/PhaseTwo"): ExtResource("18_31sk6"),
 NodePath("../../../BossMovesetControllerComponent/PhaseThree"): ExtResource("19_e8evs")
 }
+voice = SubResource("Resource_yj6s3")
 
 [node name="PhaseChangeOnHealthDamageComponent" type="Node" parent="Components/BossPhaseControllerComponent" unique_id=580729887 node_paths=PackedStringArray("health_to_phase")]
 script = ExtResource("17_livtq")
@@ -208,6 +216,7 @@ repeat_delay = 0.4
 [node name="BossActionAOEDamageComponent" type="Node" parent="BossMovesetControllerComponent/PhaseOne/SpawnAoeInFront/BossActionSpawnAOEAtPlayerFeetComponent" unique_id=1919408046]
 script = ExtResource("30_6bmxe")
 aoe_entity = ExtResource("31_pbdpo")
+size = Vector2(5, 5)
 metadata/_custom_type_script = "uid://bdoaw6km1fktk"
 
 [node name="BossActionTargetsPlayerComponent" type="Node" parent="BossMovesetControllerComponent/PhaseOne/SpawnAoeInFront/BossActionSpawnAOEAtPlayerFeetComponent" unique_id=1194292892]
