@@ -7,11 +7,15 @@ class_name MovementComponent
 @export var player_state: PlayerStateComponent
 @export var speed_modifier: MovementSpeedModifierComponent
 @export var attacker_state : AttackerStateComponent
+@export var animation : AnimationComponent
 
 @export_category("Movement")
 @export var base_speed := 20.0
 @export var acceleration := 70.0
 @export var deceleration := 100.0
+
+@export_category("Animation")
+@export var walking_animation := "walk_loop"
 
 var current_speed : float
 
@@ -54,6 +58,7 @@ func get_move_input(delta: float) -> void:
 	var dir := Vector3.ZERO
 
 	if input.length_squared() > 0.01:
+		animation.play(walking_animation)
 		var forward := camera.global_transform.basis.z
 		var right := camera.global_transform.basis.x
 
@@ -67,13 +72,14 @@ func get_move_input(delta: float) -> void:
 
 		var target_yaw := atan2(dir.x, dir.z)
 
-		## Model follows the cursor if charging attack
 		if !attacker_state.is_state(attacker_state.AttackerState.ATTACKING):
 			model.rotation.y = lerp_angle(
 				model.rotation.y,
 				target_yaw,
 				1.0 - exp(-10.0 * delta)
 			)
+	else:
+		animation.stop()
 
 	var horizontal_velocity := Vector3(
 		player.velocity.x,

@@ -32,6 +32,7 @@
 [ext_resource type="Script" uid="uid://cucw17ylmvrtx" path="res://ui/hud/boss_stats/boss_stats_ui_controller.gd" id="22_50fht"]
 [ext_resource type="Theme" uid="uid://bf8b1dj0w31ia" path="res://ui/themes/boss_hp.tres" id="22_t1t22"]
 [ext_resource type="Script" uid="uid://bka3tw43gjfft" path="res://entities/player/scripts/menu_input_component.gd" id="23_vewsg"]
+[ext_resource type="Script" uid="uid://dy7cng7ev5dwn" path="res://entities/player/scripts/animation_component.gd" id="24_2soq1"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_g4v7s"]
 radius = 0.23388672
@@ -171,7 +172,7 @@ scene = ExtResource("11_bwdx1")
 unique_name_in_owner = true
 script = ExtResource("3_8fjmc")
 
-[node name="MovementComponent" type="Node" parent="Components" unique_id=101337582 node_paths=PackedStringArray("player", "camera", "model", "player_state", "speed_modifier", "attacker_state")]
+[node name="MovementComponent" type="Node" parent="Components" unique_id=101337582 node_paths=PackedStringArray("player", "camera", "model", "player_state", "speed_modifier", "attacker_state", "animation")]
 script = ExtResource("2_fkugw")
 player = NodePath("../..")
 camera = NodePath("../../CameraGroup/CameraPivot/PhantomCamera3D")
@@ -179,6 +180,7 @@ model = NodePath("../../Model")
 player_state = NodePath("../PlayerStateComponent")
 speed_modifier = NodePath("MovementSpeedModifierComponent")
 attacker_state = NodePath("../AttackerComponent/AttackerStateComponent")
+animation = NodePath("../AnimationComponent")
 acceleration = 150.0
 deceleration = 300.0
 
@@ -243,6 +245,10 @@ one_shot = true
 process_mode = 3
 script = ExtResource("23_vewsg")
 
+[node name="AnimationComponent" type="Node" parent="Components" unique_id=1942578146]
+unique_name_in_owner = true
+script = ExtResource("24_2soq1")
+
 [node name="CameraGroup" type="Node" parent="." unique_id=1406050078]
 
 [node name="CameraPivot" type="Node3D" parent="CameraGroup" unique_id=462089270]
@@ -251,7 +257,7 @@ unique_name_in_owner = true
 [node name="Camera3D" type="Camera3D" parent="CameraGroup/CameraPivot" unique_id=1398001316]
 unique_name_in_owner = true
 physics_interpolation_mode = 1
-transform = Transform3D(1, 0, 0, 0, 3.5762787e-07, 0.99999994, 0, -0.99999994, 3.5762787e-07, 0, 8, 5.364418e-07)
+transform = Transform3D(1, 0, 0, 0, 1.7881393e-07, 0.99999994, 0, -0.99999994, 1.7881393e-07, 0, 8, 5.364418e-07)
 top_level = true
 fov = 100.0
 
