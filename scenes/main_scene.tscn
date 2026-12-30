@@ -1,9 +1,9 @@
 [gd_scene format=4 uid="uid://b8doy63c18n08"]
 
 [ext_resource type="PackedScene" uid="uid://biodk8n7oyj67" path="res://entities/player/player.tscn" id="1_w2twt"]
-[ext_resource type="PackedScene" uid="uid://osw516b546pt" path="res://entities/bosses/evil_donut/evil_donut.tscn" id="2_pw63i"]
 [ext_resource type="Script" uid="uid://b5vtxqp0m4hwt" path="res://scenes/common/entities/arena_center.gd" id="3_7ykc4"]
 [ext_resource type="Texture2D" uid="uid://bbqxvm2q7ea5s" path="res://scenes/common/entities/arena_ColorGrid.png" id="3_pu3yx"]
+[ext_resource type="PackedScene" uid="uid://bsl6gadgrjv3t" path="res://entities/bosses/virtues/chastity/chastity.tscn" id="4_pu3yx"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_pw63i"]
 
@@ -75,9 +75,6 @@ shadow_enabled = true
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1408846500]
 environment = SubResource("Environment_g4v7s")
 
-[node name="BaseBoss" parent="." unique_id=1597776665 instance=ExtResource("2_pw63i")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1614399, 0.08465183, -4.454095)
-
 [node name="Plane" type="MeshInstance3D" parent="." unique_id=1589073236]
 mesh = SubResource("ArrayMesh_7ykc4")
 surface_material_override/0 = SubResource("StandardMaterial3D_5vv0p")
@@ -93,3 +90,6 @@ collision_mask = 5
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Plane/StaticBody3D" unique_id=1148187647]
 shape = SubResource("ConcavePolygonShape3D_pu3yx")
+
+[node name="Chastity" parent="." unique_id=1613261540 instance=ExtResource("4_pu3yx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.029434681, 0.003952563, -0.22313988)

@@ -37,3 +37,5 @@ func _try_damage(hitbox: Hitbox) -> void:
 	invincibility_timer.start()
 	healthComponent.damage(hitbox.damage_instance)
 	hurtbox_hit.emit(hitbox)
+	
+	hitbox.hitbox_triggered.emit()

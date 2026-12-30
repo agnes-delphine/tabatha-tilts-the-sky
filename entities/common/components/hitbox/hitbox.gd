@@ -5,8 +5,10 @@ class_name Hitbox
 
 @export var attacker : AttackerComponent
 @export var base_damage_instance : DamageInstance
-
 var damage_instance : DamageInstance
+
+@warning_ignore("unused_signal")
+signal hitbox_triggered
 
 func set_collider_state(state: bool) -> void:
 	set_deferred("monitorable", state)

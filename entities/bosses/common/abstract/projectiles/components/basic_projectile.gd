@@ -5,6 +5,7 @@ class_name BaseProjectile
 @onready var lifetime_timer: Timer = %LifetimeTimer
 
 @export var lifetime := 15.0
+@export var free_on_collision := true
 
 var direction: Vector3
 var speed: float
@@ -15,6 +16,11 @@ signal finished(projectile: BaseProjectile)
 
 func _ready() -> void:
 	lifetime_timer.timeout.connect(finish)
+	hitbox.hitbox_triggered.connect(_on_hitbox_triggered)
+
+func _on_hitbox_triggered() -> void:
+	if free_on_collision:
+		queue_free()
 
 func activate(new_direction: Vector3, new_speed: float) -> void:
 	direction = new_direction.normalized()

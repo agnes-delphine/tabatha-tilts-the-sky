@@ -15,7 +15,8 @@ class_name MovementComponent
 @export var deceleration := 100.0
 
 @export_category("Animation")
-@export var walking_animation := "walk_loop"
+@export var idle_anim_key := "idle"
+@export var walking_anim_key := "walk"
 
 var current_speed : float
 
@@ -46,6 +47,7 @@ func _physics_process(delta: float) -> void:
 		get_move_input(delta)
 
 	player.move_and_slide()
+	animation.update_walking_anim(delta)
 
 func get_move_input(delta: float) -> void:
 	var input := Input.get_vector(
@@ -58,7 +60,6 @@ func get_move_input(delta: float) -> void:
 	var dir := Vector3.ZERO
 
 	if input.length_squared() > 0.01:
-		animation.play(walking_animation)
 		var forward := camera.global_transform.basis.z
 		var right := camera.global_transform.basis.x
 
@@ -78,8 +79,6 @@ func get_move_input(delta: float) -> void:
 				target_yaw,
 				1.0 - exp(-10.0 * delta)
 			)
-	else:
-		animation.stop()
 
 	var horizontal_velocity := Vector3(
 		player.velocity.x,

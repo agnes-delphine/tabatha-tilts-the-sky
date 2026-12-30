@@ -2,20 +2,17 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://byvx8dnqw4bps"
-path.s3tc="res://.godot/imported/tabitha_Hair.png-ba0994c51947350b516735b634a09651.s3tc.ctex"
+uid="uid://cess6cla3y28d"
+path.s3tc="res://.godot/imported/Godot_icon.svg-75e4f55ace6e50eef2b4f0842d64d3e5.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
-generator_parameters={
-"md5": "1de608286f85abeaab0fd6f1d8893925"
-}
 
 [deps]
 
-source_file="res://entities/player/tabitha_Hair.png"
-dest_files=["res://.godot/imported/tabitha_Hair.png-ba0994c51947350b516735b634a09651.s3tc.ctex"]
+source_file="res://entities/bosses/test/evil_donut/assets/Godot_icon.svg"
+dest_files=["res://.godot/imported/Godot_icon.svg-75e4f55ace6e50eef2b4f0842d64d3e5.s3tc.ctex"]
 
 [params]
 
@@ -45,3 +42,6 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=0
+svg/scale=1.0
+editor/scale_with_editor_scale=false
+editor/convert_colors_with_editor_theme=false

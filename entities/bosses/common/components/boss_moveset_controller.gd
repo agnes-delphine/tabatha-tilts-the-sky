@@ -1,8 +1,7 @@
 extends Node
 class_name BossMovesetControllerComponent
 
-@onready var boss_phase_controller: BossPhaseControllerComponent = $"../Components/BossPhaseControllerComponent"
-
+@onready var boss_phase_controller: BossPhaseControllerComponent = %BossPhaseControllerComponent
 @export var global_delay_multiplier := 1.0
 
 var _rng := RandomNumberGenerator.new()

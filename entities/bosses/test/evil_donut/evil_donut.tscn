@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://osw516b546pt"]
 
-[ext_resource type="Script" uid="uid://d3vkryj65wcsa" path="res://entities/bosses/evil_donut/evil_donut.gd" id="1_klst3"]
+[ext_resource type="Script" uid="uid://d3vkryj65wcsa" path="res://entities/bosses/test/evil_donut/evil_donut.gd" id="1_klst3"]
 [ext_resource type="PackedScene" uid="uid://2uheb5mydivy" path="res://entities/common/components/hurtbox/hurtbox.tscn" id="2_ykpv7"]
 [ext_resource type="Script" uid="uid://gfsbbqbsg80" path="res://entities/common/components/hitbox/hitbox.gd" id="3_r8f44"]
 [ext_resource type="Script" uid="uid://cdfq2i21dytg3" path="res://entities/common/scripts/health_component/damage_instance.gd" id="4_livtq"]
@@ -206,6 +206,7 @@ projectile_type = 3
 
 [node name="SpawnAoeInFront" type="Node" parent="BossMovesetControllerComponent/PhaseOne" unique_id=406711327]
 script = ExtResource("20_n0nbi")
+enabled = false
 metadata/_custom_type_script = "uid://dfgqq3s7hs5cn"
 
 [node name="BossActionSpawnAOEAtPlayerFeetComponent" type="Node" parent="BossMovesetControllerComponent/PhaseOne/SpawnAoeInFront" unique_id=664166143]
